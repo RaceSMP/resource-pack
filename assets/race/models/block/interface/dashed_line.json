@@ -1,0 +1,18 @@
+{
+    "textures": {
+        "line": "race:block/interface/dashed_line"
+    },
+    "elements": [
+        {
+            "from": [0, 0, 0],
+            "to": [16, 16, 16],
+            "faces": {
+                "up": {
+                    "uv": [0, 7, 16, 9],
+                    "rotation": 180,
+                    "texture": "#line"
+                }
+            }
+        }
+    ]
+}

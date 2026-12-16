@@ -1,0 +1,20 @@
+{
+    "sources": [
+        {
+            "type": "minecraft:unstitch",
+            "resource": "race:block/crops/wheat",
+            "divisor_x": 8,
+            "divisor_y": 1,
+            "regions": [
+                { "sprite": "race:block/crops/wheat_stage_0", "x": 0, "y": 0, "width": 1, "height": 1 },
+                { "sprite": "race:block/crops/wheat_stage_1", "x": 1, "y": 0, "width": 1, "height": 1 },
+                { "sprite": "race:block/crops/wheat_stage_2", "x": 2, "y": 0, "width": 1, "height": 1 },
+                { "sprite": "race:block/crops/wheat_stage_3", "x": 3, "y": 0, "width": 1, "height": 1 },
+                { "sprite": "race:block/crops/wheat_stage_4", "x": 4, "y": 0, "width": 1, "height": 1 },
+                { "sprite": "race:block/crops/wheat_stage_5", "x": 5, "y": 0, "width": 1, "height": 1 },
+                { "sprite": "race:block/crops/wheat_stage_6", "x": 6, "y": 0, "width": 1, "height": 1 },
+                { "sprite": "race:block/crops/wheat_stage_7", "x": 7, "y": 0, "width": 1, "height": 1 }
+            ]
+        }
+    ]
+}

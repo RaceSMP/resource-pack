@@ -1,0 +1,104 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "race:font/sub_emotes.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": [
+                "\udb80\udc01\udb80\udc02\udb80\udc03\udb80\udc04\udb80\udc05\udb80\udc06\udb80\udc07\udb80\udc08\udb80\udc09\udb80\udc0a\udb80\udc0b\udb80\udc0c\udb80\udc0d\udb80\udc0e\udb80\udc0f\udb80\udc10\udb80\udc11\udb80\udc12\udb80\udc13\udb80\udc14\udb80\udc15\udb80\udc16\udb80\udc17\udb80\udc18\udb80\udc19\udb80\udc1a\udb80\udc1b"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc01"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc02"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc03"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc04"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc05"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc06"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc07"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc08"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc09"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc0a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc0b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_sure_e_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\udb84\udc0c"]
+        },
+        { "type": "reference", "id": "minecraft:include/space" },
+        {
+            "type": "reference",
+            "id": "minecraft:include/default",
+            "filter": { "uniform": false }
+        },
+        { "type": "reference", "id": "minecraft:include/unifont" }
+    ]
+}

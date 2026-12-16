@@ -1,0 +1,2440 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue100"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue101"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue102"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue103"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue104"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue105"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue106"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue107"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue108"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue109"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue10a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue10b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue10c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue10d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue10e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue10f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue110"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue111"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue112"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue113"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue114"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue115"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue116"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue117"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue118"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue119"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue11a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_brain_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue11b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue11c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue11d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue11e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue11f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue120"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue121"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue122"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue123"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue124"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue125"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue126"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue127"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue128"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue129"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue12a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue12b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue12c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue12d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue12e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue12f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue130"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue131"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue132"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue133"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue134"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue135"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue136"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue137"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue138"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue139"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cry_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue13a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue13b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue13c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue13d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue13e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue13f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue140"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue141"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue142"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue143"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue144"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue145"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue146"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue147"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_cute_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue148"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue149"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue14a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue14b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue14c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue14d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue14e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue14f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue150"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue151"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue152"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue153"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue154"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue155"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue156"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue157"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue158"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue159"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue15a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue15b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue15c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue15d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue15e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue15f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue160"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue161"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue162"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue163"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue164"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue165"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue166"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue167"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue168"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue169"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue16a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue16b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue16c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_despair_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue16d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue16e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue16f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue170"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue171"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue172"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue173"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue174"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue175"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue176"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue177"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue178"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue179"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue17a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue17b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue17c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue17d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue17e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue17f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue180"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue181"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue182"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue183"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue184"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue185"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue186"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue187"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue188"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue189"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue18a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue18b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue18c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue18d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue18e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue18f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue190"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue191"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue192"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue193"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue194"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue195"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue196"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue197"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue198"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue199"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue19a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue19b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue19c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue19d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue19e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue19f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a0"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a1"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a2"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a3"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a4"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a5"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a6"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a7"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a8"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1a9"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1aa"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ab"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ac"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ad"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ae"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1af"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b0"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b1"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b2"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b3"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b4"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b5"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b6"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b7"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b8"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1b9"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ba"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1bb"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1bc"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_hi_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1bd"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1be"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1bf"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c0"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c1"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c2"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c3"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c4"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c5"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c6"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c7"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c8"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1c9"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ca"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1cb"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1cc"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1cd"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ce"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1cf"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d0"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_jam_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d1"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d2"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d3"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d4"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d5"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d6"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d7"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d8"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1d9"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1da"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1db"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1dc"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1dd"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1de"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1df"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e0"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e1"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e2"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e3"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e4"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e5"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e6"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e7"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e8"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1e9"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ea"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1eb"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ec"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_look_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ed"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ee"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ef"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f0"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f1"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f2"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f3"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f4"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f5"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f6"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f7"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f8"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1f9"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1fa"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1fb"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1fc"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1fd"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1fe"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue1ff"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue200"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue201"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue202"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue203"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue204"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_mad_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue205"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue206"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue207"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue208"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue209"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue20a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue20b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue20c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue20d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue20e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue20f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue210"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue211"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue212"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue213"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue214"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue215"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue216"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue217"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue218"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue219"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue21a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue21b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_scared_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue21c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue21d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue21e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue21f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue220"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue221"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue222"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue223"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue224"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue225"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue226"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue227"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue228"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue229"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue22a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue22b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue22c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue22d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue22e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue22f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue230"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue231"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue232"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue233"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue234"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue235"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue236"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue237"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue238"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue239"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue23a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue23b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue23c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue23d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue23e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue23f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue240"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue241"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue242"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue243"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue244"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue245"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue246"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue247"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue248"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue249"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue24a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue24b"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue24c"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue24d"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue24e"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue24f"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue250"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue251"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue252"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue253"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue254"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue255"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue256"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue257"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue258"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_spin_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue259"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_sure_e_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue25a"]
+        },
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_sure_e_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue25b"]
+        }
+    ]
+}

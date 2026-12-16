@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/cube_all",
+    "textures": {
+        "all": "race:block/interface/progress_bar_bg"
+    }
+}

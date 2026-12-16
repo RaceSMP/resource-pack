@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/cube_all",
+    "textures": {
+        "all": "race:block/interface/selection_cell_animation"
+    }
+}

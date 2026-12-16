@@ -1,0 +1,60 @@
+{
+    "model": {
+        "type": "minecraft:composite",
+        "models": [
+            { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_base" },
+            {
+                "type": "minecraft:select",
+                "property": "minecraft:custom_model_data",
+                "index": 0,
+                "cases": [
+                    {
+                        "when": "beef",
+                        "model": { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_beef" }
+                    },
+                    {
+                        "when": "chicken",
+                        "model": { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_chicken" }
+                    },
+                    {
+                        "when": "fillet",
+                        "model": { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_fillet" }
+                    },
+                    {
+                        "when": "mutton",
+                        "model": { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_mutton" }
+                    },
+                    {
+                        "when": "pork",
+                        "model": { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_pork" }
+                    },
+                    {
+                        "when": "rabbit",
+                        "model": { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_rabbit" }
+                    }
+                ],
+                "fallback": { "type": "minecraft:empty" }
+            },
+            {
+                "type": "minecraft:select",
+                "property": "minecraft:custom_model_data",
+                "index": 1,
+                "cases": [
+                    {
+                        "when": "lettuce",
+                        "model": { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_lettuce" }
+                    },
+                    {
+                        "when": "potato",
+                        "model": { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_potato" }
+                    },
+                    {
+                        "when": "watermelon",
+                        "model": { "type": "minecraft:model", "model": "race:item/food/bowls/bowl_watermelon" }
+                    }
+                ],
+                "fallback": { "type": "minecraft:empty" }
+            }
+        ]
+    }
+}

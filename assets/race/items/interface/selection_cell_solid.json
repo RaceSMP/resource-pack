@@ -1,0 +1,6 @@
+{
+    "model": {
+        "type": "minecraft:model",
+        "model": "race:block/interface/selection_cell_solid"
+    }
+}

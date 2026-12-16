@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:block/crop",
+    "textures": {
+        "crop": "race:block/crops/wheat_stage_4"
+    }
+}

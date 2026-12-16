@@ -1,0 +1,24 @@
+{
+    "textures": {
+        "particle": "race:block/cauldron/sappy_water_overlay3",
+        "overlay": "race:block/cauldron/sappy_water_overlay3"
+    },
+    "elements": [
+        {
+            "faces": {
+                "down": {
+                    "texture": "#overlay",
+                    "uv": [2, 2, 14, 14]
+                },
+                "up": {
+                    "texture": "#overlay",
+                    "uv": [2, 2, 14, 14]
+                }
+            },
+            "shade": false,
+            "to": [14, 8, 14],
+            "from": [2, 8, 2]
+        }
+    ],
+    "ambientocclusion": false
+}

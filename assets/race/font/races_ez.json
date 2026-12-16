@@ -1,0 +1,11 @@
+{
+    "providers": [
+        {
+            "type": "bitmap",
+            "file": "race:font/animated/races_ez_packed.png",
+            "ascent": 8,
+            "height": 8,
+            "chars": ["\ue100"]
+        }
+    ]
+}
